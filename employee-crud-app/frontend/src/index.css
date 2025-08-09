@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; margin: 16px; }
+.container { max-width: 1000px; margin: 0 auto; }
+.controls { margin-bottom: 12px; display:flex; gap:8px; align-items:center; }
+.ag-theme-alpine { height: 400px; width: 100%; }
